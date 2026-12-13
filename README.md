@@ -102,7 +102,4 @@ The hardened client needs `keys/server_public.pem` in its folder. `gen_keys.py` 
 - [`screenshots/README.md`](screenshots/README.md) lists every screenshot, with its figure number in the report.
 - The consolidated report in `docs/` covers the four project phases. Its Phase C section is the corrected malware study.
 
-## 7. Authors
 
-Team members: [add names, roll numbers and section].
-Course: CY2004 Cyber Security, FAST School of Computing, NUCES.
